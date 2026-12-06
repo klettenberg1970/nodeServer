@@ -7,7 +7,7 @@ export const createNewObject = async(feeds)=>{
    
     const groupedfeeds = {}
 
-     for (const feed of feeds.feeds) {
+     for (const feed of feeds) {
      if (!groupedfeeds[feed.kategorie]) {
        groupedfeeds[feed.kategorie] = {}; // {} statt []
      }

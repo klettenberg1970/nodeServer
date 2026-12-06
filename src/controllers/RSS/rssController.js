@@ -5,23 +5,14 @@ import { createNewObject} from './rssSort.js'
 
 const parser = new Parser();
 
-export const getnamen = asyncHandler(async (req, res) => {
-    const feeds = await RSS.find();
-    res.json(feeds);
-});
-
-export const getAllFeeds = asyncHandler(async (req, res) => {
-    const feeds = await RSS.find();
-    
-
-    res.json({ feeds });
-});
 
 export const getAllSortedFeeds = asyncHandler(async (req, res) => {
     const daten = await RSS.find();
-    const feeds =  createNewObject(daten)
+   
+    const feeds = await createNewObject(daten)
+  
 
-    res.json({ feeds });
+    res.json( {feeds} );
 });
 
 
