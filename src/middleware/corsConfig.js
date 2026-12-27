@@ -11,9 +11,9 @@ const allowedOrigins = [
     'http://127.0.0.1:8000',
     'http://192.168.178.93:8000',
     /\.onrender\.com$/,
-    /\.github\.io$/,
+   'https://klettenberg1970.github.io',
     /\.localhost:\d+$/,
-    /\.run\.app$/ // <--- DAS HIER FEHLT: Erlaubt alle Cloud-Run-Dienste
+    /\.run\.app$/ 
 ];
 
 const corsOptions = {
