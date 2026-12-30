@@ -4,7 +4,7 @@ import { toMarkdownBytes, formatFromExtension } from '@firecrawl/anydoc';
 import asyncHandler from '../../middleware/asyncHandler.js';
 
 // Standard-Ordnername in Google Drive unter Obsidian, falls kein Ordner übergeben wird
-const DEFAULT_FOLDER_NAME = 'Unsortiert';
+const DEFAULT_FOLDER_NAME = 'Inbox';
 
 /**
  * Ermittelt die Folder-ID anhand des Namens innerhalb des Obsidian-Hauptordners
